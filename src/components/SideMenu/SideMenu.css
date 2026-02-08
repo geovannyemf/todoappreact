@@ -1,0 +1,109 @@
+.side-menu {
+    background-color: #f5f5f5;
+    border-right: 2px solid #ddd;
+    padding: 10px;
+    height: 100vh;
+    overflow-y: auto;
+    transition: width 0.3s ease;
+    width: 250px;
+}
+
+.side-menu.closed {
+    width: 60px;
+    padding: 10px;
+}
+
+.menu-toggle-button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+.menu-toggle-button:hover {
+    background-color: #e0e0e0;
+}
+
+.menu-content h3 {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.menu-item {
+    margin: 5px 0;
+}
+
+.menu-item-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.menu-item-header:hover {
+    background-color: #e0e0e0;
+}
+
+.menu-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 10px;
+    padding: 0 5px;
+    color: #666;
+}
+
+.menu-spacer {
+    display: inline-block;
+    width: 20px;
+    text-align: center;
+    color: #999;
+}
+
+.menu-label {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+.menu-link {
+    font-size: 14px;
+    color: #0066cc;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.menu-link:hover {
+    color: #0052a3;
+    text-decoration: underline;
+}
+
+.menu-children {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+@media (max-widht: 768px) {
+    .side-menu {
+        width: 200px;
+    }
+    
+    .side-menu-closed {
+        width: 50px;
+    }
+}
